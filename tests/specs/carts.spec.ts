@@ -23,7 +23,7 @@ test('Cart item lifecycle should support create, add, update, replace, and delet
     epic: 'Grocery Store API Automation',
     feature: 'Carts',
     story: 'Manage cart items with fully dynamic data',
-    owner: 'OpenAI',
+    owner: 'Muhammad Bilal',
     severity: 'critical',
     tags: ['api', 'cart', 'crud'],
     description: 'Creates a cart, adds a dynamic product, updates quantity, replaces the product, and deletes the item without using hardcoded ids.',

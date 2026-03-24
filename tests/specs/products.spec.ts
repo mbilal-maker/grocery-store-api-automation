@@ -10,7 +10,7 @@ test('GET /products should return an inventory list', async ({ api }) => {
     epic: 'Grocery Store API Automation',
     feature: 'Products',
     story: 'List available products',
-    owner: 'OpenAI',
+    owner: 'Muhammad Bilal',
     severity: 'critical',
     tags: ['api', 'products', 'regression'],
     description: 'Validates that the products endpoint returns a non-empty inventory list using environment-driven query parameters.',

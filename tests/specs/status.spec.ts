@@ -10,7 +10,7 @@ test('GET /status should return UP', async ({ api }) => {
     epic: 'Grocery Store API Automation',
     feature: 'Status',
     story: 'Validate API availability',
-    owner: 'OpenAI',
+    owner: 'Muhammad Bilal',
     severity: 'critical',
     tags: ['api', 'smoke', 'status'],
     description: 'Verifies that the API status endpoint responds with a healthy UP status.',

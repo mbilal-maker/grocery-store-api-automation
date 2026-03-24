@@ -30,7 +30,7 @@ test('Order lifecycle should support create, read, update, list, and delete', as
     epic: 'Grocery Store API Automation',
     feature: 'Orders',
     story: 'Manage orders using a dynamically generated client and cart',
-    owner: 'OpenAI',
+    owner: 'Muhammad Bilal',
     severity: 'blocker',
     tags: ['api', 'orders', 'crud'],
     description: 'Registers a new API client, creates an order from a dynamic cart, validates the order, updates it, lists it, and deletes it.',
